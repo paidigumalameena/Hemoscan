@@ -1,0 +1,7 @@
+{
+  "name": "HemoScan",
+  "description": "AI-Based Hemoglobin Detection System",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

@@ -1,101 +1,20 @@
-# HemoscanAI-Based Hemoglobin Detection System
-📌 Project Overview
+<div align="center">
+<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+</div>
 
-HemoScan is an AI-powered healthcare system designed to detect hemoglobin levels and identify possible signs of Anemia using non-invasive image analysis. The system analyzes images of the eye conjunctiva or fingernail and predicts whether a person has normal or low hemoglobin levels.
+# Run and deploy your AI Studio app
 
-The goal of this project is to provide an accessible and affordable screening tool that can assist in early detection of Iron Deficiency Anemia, especially in rural or resource-limited areas.
+This contains everything you need to run your app locally.
 
-🎯 Objectives
+View your app in AI Studio: https://ai.studio/apps/40e27540-54ee-4730-a60e-bc1500a8209f
 
-Develop a non-invasive system to estimate hemoglobin levels.
+## Run Locally
 
-Use machine learning to analyze visual features from images.
+**Prerequisites:**  Node.js
 
-Provide a simple interface for users to upload images and view results.
 
-Assist in early detection of anemia-related health risks.
-
-⚙️ Features
-
-Image-based hemoglobin analysis
-
-Machine learning prediction model
-
-User-friendly web interface
-
-Health status classification (Normal / Mild / Severe anemia)
-
-Dashboard for viewing results
-
-🏗️ Project Architecture
-
-Data Acquisition
-
-Capture eye or fingernail images using camera.
-
-Data Preprocessing
-
-Image resizing
-
-Noise removal
-
-Color normalization
-
-Feature Extraction
-
-RGB color analysis
-
-Texture features
-
-Histogram analysis
-
-Machine Learning Model
-
-Trained using labeled medical datasets.
-
-Predicts hemoglobin status.
-
-Prediction & Analysis
-
-Classifies health condition.
-
-Web Interface
-
-Upload image
-
-Display prediction results.
-
-🛠️ Technologies Used
-Category	Tools
-Programming Language	Python
-Image Processing	OpenCV
-Machine Learning	Scikit-learn / TensorFlow
-Data Handling	NumPy, Pandas
-Web Framework	Flask / Streamlit
-Visualization	Matplotlib / Plotly
-📂 Project Structure
-HemoScan/
-│
-├── dataset/
-│   ├── images
-│   └── labels
-│
-├── models/
-│   └── hemoglobin_model.pkl
-│
-├── app/
-│   └── app.py
-│
-├── preprocessing/
-│   └── image_processing.py
-│
-├── training/
-│   └── train_model.py
-│
-├── static/
-│   └── uploaded_images
-│
-├── templates/
-│   └── index.html
-│
-└── README.md
+1. Install dependencies:
+   `npm install`
+2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
+3. Run the app:
+   `npm run dev`
